@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "AFKline"
+version = "0.1.0"
+description = "A lightweight Minecraft Java Edition connection keep-alive client"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.9"
+dependencies = ["cryptography>=42"]
+keywords = ["minecraft", "java-edition", "keep-alive", "protocol", "asyncio"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Operating System :: OS Independent",
+    "Topic :: Games/Entertainment",
+    "Topic :: Internet",
+]
+
+[project.urls]
+Homepage = "https://github.com/Auralv99/AFKline"
+Repository = "https://github.com/Auralv99/AFKline"
+Issues = "https://github.com/Auralv99/AFKline/issues"
+Changelog = "https://github.com/Auralv99/AFKline/blob/main/CHANGELOG.md"
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[tool.setuptools]
+packages = ["AFKline"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
